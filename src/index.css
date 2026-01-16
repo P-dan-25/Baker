@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+*{
+  font-family: "Lora", serif;
+}
+
+.Banner{
+  background-image: linear-gradient(#000000aa,#000000a2), url('cake2.avif');
+  height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.Banner-text{
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.btn-order{
+  text-decoration: none;
+  background-color: #1f1f1f;
+  color: #fff;
+  padding: 8px 25px;
+  border-radius: 20px;
+  transition: 1s;
+}
+.btn-order:hover{
+  background-color: #000;
+}
+.card-features{
+  background-color:#1f1f1f;
+  color: #fff;
+  text-align: center;
+  padding: 50px 0px ;
+}
+.icon-features{
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+.card-features p{
+  font-size: 16px;
+  font-weight: bold;
+}
+.card-features:hover{
+  cursor: pointer;
+  background-color: #000;
+}
+.card-features h6{
+  font-size: 25px;
+}
+.call{
+  background-color: #1f1f1f;
+  color: #fff;
+  text-align: center;
+  padding-top: 50px;
+}
+.call h5{
+  font-size: 25px;
+}
+.add-to-cart{
+  font-size: 30px;
+  color: rgb(75, 103, 103);
+}
+.add-to-cart:hover{
+  color: #000;
+  cursor: pointer;
+}
+.cart-item-minus{
+  color:#ff0000;
+  font-size: 30px ;
+}
+.cart-item-minus:hover{
+  cursor: pointer;
+}
+.cart-item-plus{
+  color: #008000;
+  font-size: 30px;
+}
+.cart-item-plus:hover{
+  cursor: pointer;
+}
+.icon-nav{
+  font-size: 30px;
+  color: #fff;
+}
+/* .cart-container{
+  font-size: 100px;
+
+} */
+.image-cart{
+  height: 100px;
+  width: 100px;
+  border: 5px solid rgb(97, 39, 159);
+  border-radius: 50%;
+}
+.cart-icon-delete:hover{
+  font-size: 25px;
+  cursor: pointer;
+}
+.our-categories{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.cat-list{
+  flex-basis: 18px;
+}
+@media (max-width:992px) {
+  .our-categories{
+    flex-direction: column;
+  }
+  .cat-list{
+    margin-bottom: 10px;
+  }
+  .cat-list img{
+    display: none;
+  }
+}
+.cat-list:hover{
+  cursor: pointer;
+}
